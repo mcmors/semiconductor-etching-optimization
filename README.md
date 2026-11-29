@@ -1,6 +1,10 @@
 # Semiconductor Etching Optimization
 
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://semiconductor-etching-lab.streamlit.app)
+
 ### Physics-Based Process Simulation, Machine Learning, Uncertainty Quantification and Bayesian Optimization
+
+
 
 **Author:** Michael Chukwuka  
 Ph.D. Candidate in Experimental Nuclear Physics | University of Kansas
@@ -191,6 +195,30 @@ A random-search baseline provides a comparison under an equivalent physics evalu
 
 ## Interactive Dashboard
 
+### Process Simulator
+
+![Process Simulator](docs/screenshots/process_simulator.png)
+
+### Machine Learning Predictions
+
+![ML Predictions](docs/screenshots/ml_predictions.png)
+
+### Global Sensitivity Analysis
+
+![Global Sensitivity](docs/screenshots/global_sensitivity.png)
+
+### Uncertainty Quantification
+
+![Uncertainty](docs/screenshots/uncertainty_analysis.png)
+
+### Process Optimization
+
+![Optimization](docs/screenshots/process_optimization.png)
+
+### Model Performance
+
+![Model Performance](docs/screenshots/model_performance.png)
+
 The Streamlit application includes:
 
 - Interactive wafer simulation.
@@ -199,6 +227,7 @@ The Streamlit application includes:
 - Uncertainty quantification.
 - Process optimization.
 - Model performance and computational benchmarking.
+
 
 ## Technologies
 
