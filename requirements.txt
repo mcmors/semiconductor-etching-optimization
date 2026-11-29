@@ -1,11 +1,13 @@
-numpy
-scipy
-pandas
-matplotlib
-scikit-learn
-joblib
-torch
-SALib
-streamlit
-plotly
-threadpoolctl
+--extra-index-url https://download.pytorch.org/whl/cpu
+
+numpy==2.2.6
+scipy==1.15.3
+pandas==2.3.3
+matplotlib==3.10.9
+scikit-learn==1.7.2
+joblib==1.6.0
+torch==2.14.1+cpu
+SALib==1.6.0
+streamlit==1.65.0
+plotly==7.2.0
+threadpoolctl==3.8.0
